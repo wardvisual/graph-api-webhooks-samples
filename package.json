@@ -4,7 +4,7 @@
   "description": "Graph API Webhooks Sample",
   "main": "index.js",
   "scripts": {
-    "start": "node heroku/index.js"
+    "start": "node init && node heroku/index.js"
   },
   "dependencies": {
     "body-parser": "~1.15.0",
